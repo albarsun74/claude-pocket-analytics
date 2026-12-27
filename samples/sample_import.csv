@@ -1,0 +1,4 @@
+date,item,category,quantity,unit_price,total amount,location,notes,refund_check
+2026-12-25,Milk,Food,2,1.50,3.00,DMart,,0
+2026-12-26,Shoes,Clothing,1,40.00,40.00,Mall,keep the bill,1
+2026-12-27,Milk,Food,1,1.50,1.50,DMart,,0
