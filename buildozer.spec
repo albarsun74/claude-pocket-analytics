@@ -1,4 +1,5 @@
 [app]
+android.accept_sdk_license = True
 title = Pocket Analytics
 package.name = pocketanalytics
 package.domain = org.pocketanalytics
