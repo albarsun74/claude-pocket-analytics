@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.buildozer/
+bin/
+*.apk
+*.aab
+*.keystore
+*.jks
+database.db
+pocket_analytics_export.csv
